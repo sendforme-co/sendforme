@@ -1,0 +1,24 @@
+{
+  "name": "sendforme",
+  "displayName": "SendForMe",
+  "version": "1.0.0",
+  "description": "SendForMe lets your AI agent mail real paper letters: it writes the letter or takes your PDF, and SendForMe prints it, mails it by USPS First-Class or Certified Mail, and tracks it.",
+  "author": {
+    "name": "Great Work LLC",
+    "email": "hello@greatwork.company"
+  },
+  "homepage": "https://sendforme.co",
+  "repository": "https://github.com/sendforme-co/sendforme",
+  "license": "MIT",
+  "keywords": [
+    "mail",
+    "letters",
+    "certified mail",
+    "ai agent",
+    "mcp",
+    "mcp server",
+    "send letter online",
+    "print and mail"
+  ],
+  "logo": "assets/icon-512.png"
+}
